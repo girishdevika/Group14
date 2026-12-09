@@ -1,6 +1,6 @@
 
 library(readr)
-shopping_data <- read_csv("Shopping_CustomerData.csv")
+shopping_data <- read_csv("./data/Shopping_CustomerData.csv") #updated dataset path - 09/12
 df<-shopping_data
 
 
