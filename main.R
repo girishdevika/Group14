@@ -9,8 +9,8 @@ scripts <- c(
   "01_data_loading_Daljit.R",
   "02_descriptive_stats_Simrandeep.R",
   "03_cross_tabulation_compute_Devika.R",
-  "04_test_and_analysis_harsh.R",
-  "05_box_plot_rohan.R"
+  "04_test_and_analysis_Harsh.R",
+  "05_box_plot_Rohan.R"
 )
 
 for (s in scripts) {
