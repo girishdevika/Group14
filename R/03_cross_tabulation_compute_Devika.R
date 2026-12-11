@@ -45,7 +45,9 @@ output_dir <- "plots"
 dir.create(output_dir, showWarnings = FALSE, recursive = TRUE)
 
 # Open the PNG device inside that folder
-png(file.path(output_dir, "histogram.png"))
+png(file.path(output_dir, "histogram.png"),  width = 1200,
+    height = 800,
+    res = 120)
 
 # Plot histogram
 hist(
